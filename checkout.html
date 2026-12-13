@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan - DapurKita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">🍱 DapurKita</a>
+    <button class="nav-toggle" aria-label="Buka menu">☰</button>
+    <nav class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="menu.html">Paket Katering</a>
+        <a class="active" href="checkout.html">Pemesanan</a>
+        <a href="riwayat.html">Riwayat</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="page-heading left">
+        <span class="eyebrow">FORM PEMESANAN</span>
+        <h1>Pesan Katering <em>Sekarang.</em></h1>
+        <p>Lengkapi data pemesanan dan jadwal pengiriman.</p>
+    </section>
+
+    <div class="checkout-layout">
+        <section class="panel">
+            <h2>Daftar Pesanan</h2>
+            <div id="cart-items"></div>
+            <a href="menu.html" class="text-link">← Tambah paket lainnya</a>
+        </section>
+
+        <section class="panel">
+            <h2>Data Pelanggan</h2>
+            <div class="summary-line"><span>Subtotal</span><strong id="subtotal">Rp0</strong></div>
+            <div class="summary-line"><span>Biaya pengiriman</span><strong id="delivery-fee">Rp0</strong></div>
+            <div class="summary-line total"><span>Total Pembayaran</span><strong id="grand-total">Rp0</strong></div>
+
+            <form id="checkout-form">
+                <label for="customer-name">Nama Pelanggan</label>
+                <input type="text" id="customer-name" placeholder="Nama lengkap" minlength="2" required>
+
+                <label for="customer-phone">Nomor WhatsApp</label>
+                <input type="tel" id="customer-phone" placeholder="Contoh: 081234567890" pattern="[0-9]{10,15}" required>
+
+                <label for="customer-address">Alamat Pengiriman</label>
+                <textarea id="customer-address" placeholder="Masukkan alamat lengkap" required></textarea>
+
+                <label for="delivery-date">Tanggal Pengiriman</label>
+                <input type="date" id="delivery-date" required>
+
+                <label for="delivery-time">Waktu Pengiriman</label>
+                <select id="delivery-time" required>
+                    <option value="">Pilih waktu</option>
+                    <option value="08.00 - 10.00">08.00 - 10.00</option>
+                    <option value="10.00 - 12.00">10.00 - 12.00</option>
+                    <option value="12.00 - 14.00">12.00 - 14.00</option>
+                    <option value="14.00 - 16.00">14.00 - 16.00</option>
+                    <option value="16.00 - 18.00">16.00 - 18.00</option>
+                </select>
+
+                <label for="payment-method">Metode Pembayaran</label>
+                <select id="payment-method" required>
+                    <option value="">Pilih pembayaran</option>
+                    <option value="Transfer">Transfer Bank</option>
+                    <option value="Tunai">Tunai</option>
+                </select>
+
+                <div id="transfer-info" class="payment-info" hidden>
+                    <h3>Informasi Rekening</h3>
+                    <p>Silakan transfer ke rekening berikut:</p>
+                    <p><strong>Bank:</strong> ISI NAMA BANK</p>
+                    <p><strong>Nomor Rekening:</strong> ISI NOMOR REKENING</p>
+                    <p><strong>Atas Nama:</strong> ISI NAMA PEMILIK</p>
+                </div>
+
+                <div id="cash-info" class="payment-info" hidden>
+                    <h3>Pembayaran Tunai</h3>
+                    <label for="cash-amount">Uang Dibayarkan</label>
+                    <input type="number" id="cash-amount" min="0" placeholder="Masukkan uang pelanggan">
+                    <p id="change-info" aria-live="polite"></p>
+                </div>
+
+                <label for="notes">Catatan Pesanan</label>
+                <textarea id="notes" placeholder="Contoh: makanan tidak pedas"></textarea>
+                <p id="form-error" class="form-error" role="alert"></p>
+                <button type="submit" class="btn full">Konfirmasi Pesanan</button>
+            </form>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <strong>🍱 DapurKita Catering</strong>
+    <p>© 2026 DapurKita.</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Katering - DapurKita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">🍱 DapurKita</a>
+    <button class="nav-toggle" aria-label="Buka menu">☰</button>
+    <nav class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a class="active" href="menu.html">Paket Katering</a>
+        <a href="checkout.html">Pemesanan</a>
+        <a href="riwayat.html">Riwayat</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="page-heading">
+        <span class="eyebrow">MENU KAMI</span>
+        <h1>Pilih Paket <em>Favoritmu.</em></h1>
+        <p>Temukan paket makanan yang sesuai dengan kebutuhan acaramu.</p>
+    </section>
+
+    <section class="menu-tools">
+        <input type="search" id="search-menu" placeholder="Cari paket katering..." aria-label="Cari paket katering">
+        <div class="filter-row" id="category-filters">
+            <button class="filter-btn active" data-category="Semua">Semua</button>
+            <button class="filter-btn" data-category="Harian">Harian</button>
+            <button class="filter-btn" data-category="Box">Nasi Box</button>
+            <button class="filter-btn" data-category="Acara">Paket Acara</button>
+        </div>
+    </section>
+
+    <section class="menu-grid" id="menu-list" aria-live="polite"></section>
+
+    <div class="floating-cart">
+        <span>🛒 Keranjang: <strong id="cart-count">0</strong> porsi</span>
+        <a href="checkout.html" class="btn">Lanjut Pesan →</a>
+    </div>
+</main>
+
+<footer>
+    <strong>🍱 DapurKita Catering</strong>
+    <p>© 2026 DapurKita.</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
